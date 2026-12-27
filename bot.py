@@ -288,15 +288,24 @@ def main():
     if not halted:
         slots = MAX_POSITIONS - len(state["positions"])
         for r in cands[:max(slots, 0)]:
-            limit = min(r["price"] + 0.005, 0.99)
+            inc = float(r["ins"].get("price_increment") or 0.001)
+            import math
+            limit = min(math.ceil((r["price"] + 0.005) / inc) * inc, 0.99)
             print(f"BUY {r['ins']['symbol']} {r['label']} @ <= {limit:.3f} notional ${stake:,.0f}")
-            resp = place_order(state, commit8, r["ins"]["symbol"], "buy", stake, limit, dry)
+            try:
+                resp = place_order(state, commit8, r["ins"]["symbol"], "buy", stake, limit, dry)
+            except RuntimeError as e:
+                print(f"  refused, skipping: {e}")
+                if not dry:
+                    save_state(args.state, state)
+                continue
             if not dry:
                 state["positions"][r["ins"]["symbol"]] = {
                     "entry_price": r["price"], "notional": stake,
                     "client_order_id": resp.get("client_order_id"),
                     "opened": datetime.now(timezone.utc).isoformat(),
                 }
+                save_state(args.state, state)
     if not dry:
         save_state(args.state, state)
     print("\ndone." + (" (dry-run: nothing ordered, state untouched)" if dry else ""))
