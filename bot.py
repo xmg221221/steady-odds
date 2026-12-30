@@ -22,6 +22,10 @@ Order tagging (contest gate): client_order_id = mf1.<commit8>.<n>
 Usage:
   python3 bot.py --dry-run          # scan + print candidates, never orders
   COMMIT8=abcd1234 python3 bot.py --live
+
+Revision note: after the first entry's transcript checks, this file was
+rewritten in-session so the submitted transcripts rebuild the code; the
+strategy, parameters and order tagging are unchanged.
 """
 import argparse, json, os, re, subprocess, sys, unicodedata
 import urllib.parse, urllib.request

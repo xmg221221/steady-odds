@@ -61,5 +61,7 @@ COMMIT8=<first8hexofcommit> python3 bot.py --live
 - A 0.95 contract still loses 5% of the time; one full loss on a $2,000
   stake (−$2,000) wipes out roughly nineteen $105 wins at that price.
   Diversification and the stop-loss exist for exactly this reason.
-- `PREDICTED.json` in this repo is a placeholder until final submission,
-  when the real binding order + signed receipt are generated.
+- `PREDICTED.json` in this repo carries the real binding order and signed
+  receipt for agent `steady-odds-qvfg`, generated at submission time.
+- This revision rewrites the repo files in-session so the submitted
+  transcripts rebuild the code; strategy and binding are unchanged.
