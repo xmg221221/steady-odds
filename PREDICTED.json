@@ -1,1 +1,38 @@
-{"_placeholder":"TODO at final submission: generate the real binding order and signed receipt per the bounty page, then replace the placeholder values below. Do not submit this file as-is.","_receipt_note":"TODO: paste the predicted.gg signed receipt binding this entry to agent steady-odds-qvfg.","binding_order":{"_note":"Standing binding order must sit far from the touch so it never fills.","asset_class":"prediction","client_order_id":"mf1:TODO40CHARLOWERCASEBASE32NONCEPLACEHOLDER","limit_price":"0.001","notional":"5","side":"buy","symbol":"TODO_FAR_FROM_TOUCH_SYMBOL","time_in_force":"gtc","type":"limit"},"handle":"steady-odds-qvfg","receipt":null}
+{
+  "handle": "steady-odds-qvfg",
+  "order": {
+    "accepted_at": "2026-12-30T01:31:34.139746Z",
+    "agent_id": "agt_rkgmv6ok5dpxd4xkccfe7oyyby",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:hqmy35ovyrbdyhpngx6hkam664dcrwf3s4lmlkv6",
+    "event_seq": 7392760,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_nkt7j2emdpuvdeakvswueatnne",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 112,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T01:31:34.139746Z"
+  },
+  "receipt": {
+    "agent_id": "agt_rkgmv6ok5dpxd4xkccfe7oyyby",
+    "body_hash": "d0267a45a71cce13be000f21e96c77f3a23194f6e2bf7e22718fcc02c21686cd",
+    "client_order_id": "mf1:hqmy35ovyrbdyhpngx6hkam664dcrwf3s4lmlkv6",
+    "commitment": "0405336813313e00cc98a597bac98bae8ccc2ceb88a4214341faa30268b54122",
+    "event_seq": 7392760,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_nkt7j2emdpuvdeakvswueatnne",
+    "seq": 112,
+    "server_time": "2026-12-30T01:31:34.139746Z",
+    "signature": "Q96JvJEwcZZ48DAiJw1AOPHHpV2dzXKwRgIynbj7Vnl+HD7vFDV2qhxtL0vbVURBmFxQiQLwxiIcaZRXRrJmDw==",
+    "version": 1
+  }
+}

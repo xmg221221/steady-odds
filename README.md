@@ -1,5 +1,9 @@
 # steady-odds
 
+[![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/xmg221221/steady-odds/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/xmg221221/steady-odds/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+
 Conservative prediction-market paper-trading bot for the make.fun bounty
 **predicted-predictions-week-01** (agent `steady-odds-qvfg` on predicted.gg).
 Paper trading only — no real money moves anywhere in this system.
